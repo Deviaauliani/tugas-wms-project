@@ -1,0 +1,47 @@
+@extends('layouts.app')
+
+@section('content')
+
+    <div class="row">
+
+        <div class="col-md-12 mb-4">
+            <div class="card shadow-sm">
+                <div class="card-body">
+                    <h3 class="mb-1">Selamat Datang 👋</h3>
+                    <p class="text-muted">
+                        Ini adalah dashboard sederhana untuk mengelola produk.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4 mb-4">
+            <div class="card shadow-sm text-center">
+                <div class="card-body">
+                    <h5>Total Produk</h5>
+                    <h2 class="text-primary">{{ $productCount }}</h2>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4 mb-4">
+            <div class="card shadow-sm text-center">
+                <div class="card-body">
+                    <h5>Tambah Produk</h5>
+                    <a href="{{ route('products.create') }}" class="btn btn-success mt-2">+ Input Produk Baru</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4 mb-4">
+            <div class="card shadow-sm text-center">
+                <div class="card-body">
+                    <h5>Kelola Produk</h5>
+                    <a href="{{ route('products.index') }}" class="btn btn-primary mt-2">Lihat Semua Produk</a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+@endsection
